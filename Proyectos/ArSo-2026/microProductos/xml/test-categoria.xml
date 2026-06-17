@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<categoria id="1" ruta="abcd">
+    <descripcion>Test Descripción Categoria</descripcion>
+    <nombre>Test Categoria</nombre>
+    <categoria id="2" ruta="efgh">
+        <descripcion>Test Descripción Subcategoria</descripcion>
+        <nombre>Test Subcategoria</nombre>
+    </categoria>
+</categoria>
